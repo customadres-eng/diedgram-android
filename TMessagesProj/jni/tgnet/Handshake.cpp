@@ -371,7 +371,7 @@ void Handshake::processHandshakeResponse_resPQ(TLObject *message, int64_t messag
                                                   "UqOZ8kkEzhEUIClwXZUforrsIu8U3fbfSsa2c7J+THbxnXAzAvHnRPb/4GflqO2k\n"
                                                   "3mP5UXysjt4aWmbogW7rivY889ghaeYQ6QIDAQAB\n"
                                                   "-----END RSA PUBLIC KEY-----");
-                serverPublicKeysFingerprints.push_back(0xb7a463fcc878837e);
+                serverPublicKeysFingerprints.push_back(0x13cd79dce9de6fdb);
             }
 
             size_t count2 = serverPublicKeysFingerprints.size();
